@@ -6,7 +6,7 @@ import { Award, Badge, ClothingGear, Color, Gear, GearPower, HeadGear, Image, Le
  *
  * query DownloadSearchReplayQuery
  *
- * Generated 30/08/2023 from SplatNet 3 4.0.0-091d4283.
+ * Generated 29/04/2026 from SplatNet 3 10.0.0-dfefd0af.
  */
 interface DownloadSearchReplayQuery_2805ee5 {
     replay: /** Replay */ OperationFieldType<'DownloadSearchReplayQuery', 'replay', {

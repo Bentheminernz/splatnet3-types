@@ -6,7 +6,7 @@ import { Brand, ClothingGear, GearPower, HeadGear, Image, OrderGesotownGearPaylo
  *
  * mutation SaleGearDetailOrderGesotownGearMutation
  *
- * Generated 30/08/2023 from SplatNet 3 4.0.0-091d4283.
+ * Generated 29/04/2026 from SplatNet 3 10.0.0-dfefd0af.
  */
 interface SaleGearDetailOrderGesotownGearMutation_bb716c3 {
     orderGesotownGear: /** OrderGesotownGearPayload */ OperationFieldType<'SaleGearDetailOrderGesotownGearMutation', 'orderGesotownGear', {

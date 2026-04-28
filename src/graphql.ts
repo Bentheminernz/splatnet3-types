@@ -160,13 +160,14 @@ type requests = requests_app & requests_app_usagi & requests_widgetextension_ios
 type KnownRequestName = keyof typeof generated_named_types;
 type NamedRequest<T extends KnownRequestName> = typeof generated_named_types[T][keyof typeof generated_named_types[T]];
 
-export type RequestName<T extends RequestId | keyof RequestNames> = RequestNames[T];
+export type RequestName<T extends RequestId | keyof RequestNames> =
+    T extends keyof RequestNames ? RequestNames[T] : never;
 export type RequestNames = {
     [R in NamedRequest<KnownRequestName> as R['id']]: R['name'];
 };
 
 export type RequestIds<T extends RequestId | KnownRequestName> =
-    T extends RequestId ? RequestIds<RequestName<T>> :
+    T extends RequestId ? RequestName<T> extends KnownRequestName ? RequestIds<RequestName<T>> : never :
     T extends KnownRequestName ? NamedRequest<T> extends {id: RequestId | KnownRequestId} ? NamedRequest<T>['id'] : never :
     never;
 

@@ -199,6 +199,8 @@ export interface BynameReward {
     __typename: 'BynameReward';
     id: string;
     byname: string;
+    name: string;
+    image: Image;
 }
 export interface CardSleeveReward {
     __typename: 'CardSleeveReward';
@@ -226,6 +228,7 @@ export interface GraffitiReward {
 export interface ChallengeHome {
     currentPaintPoint: number;
     challengeJourneys: ChallengeJourneyConnection;
+    state: ChallengeState | keyof typeof ChallengeState;
 }
 
 export interface SupportChallengePayload {
@@ -309,6 +312,8 @@ export interface CoopHistoryDetail {
     jobScore: number | null;
     jobRate: number | null;
     jobBonus: number | null;
+    bossResults: CoopBossResult[] | null;
+    boss: CoopEnemy | null;
 }
 
 export interface CoopBossResult {
@@ -370,8 +375,14 @@ export interface CoopEnemyResult {
 
 export interface CoopEnemy {
     id: string;
+    coopEnemyId: number;
     name: string;
     image: Image;
+}
+
+export interface CoopDefeatEnemyRecord {
+    defeatCount: number;
+    enemy: CoopEnemy;
 }
 
 export interface CoopResult {
@@ -430,6 +441,9 @@ export type CoopHistoryDetailConnection = Connection<CoopHistoryDetail>;
 export interface CoopRecord {
     bigRunRecord: CoopBigRunRecord;
     teamContestRecord: CoopTeamContestRecord;
+    defeatBossRecords: CoopDefeatEnemyRecord[];
+    defeatEnemyRecords: CoopDefeatEnemyRecord[];
+    stageHighestRecords: CoopStageHighestRecord[];
 }
 
 export interface CoopBigRunRecord {
@@ -448,6 +462,7 @@ export interface CoopBigRunRecordItem {
     highestGrade: CoopGrade;
     highestGradePoint: number;
     highestJobScore: number;
+    rankPercentile: number | null;
 }
 
 export interface CoopTeamContestRecord {
@@ -455,6 +470,12 @@ export interface CoopTeamContestRecord {
     bronze: number;
     gold: number;
     silver: number;
+}
+
+export interface CoopStageHighestRecord {
+    coopStage: CoopStage;
+    grade: CoopGrade;
+    gradePoint: number;
 }
 
 export interface Fest {
@@ -473,7 +494,12 @@ export interface Fest {
     isVotable: boolean;
     undecidedVotes: FestVoteConnection | null;
     tricolorStage: VsStage;
+    timetable: VsSchedule | null;
+    tricolorStages: VsStage[] | null;
 }
+
+export type FestConnection = Connection<Fest>;
+export type FestEdge = Edge<Fest>;
 
 export interface FestTeam {
     __typename: 'FestTeam';
@@ -497,16 +523,28 @@ export interface FestVote {
 export interface FestTeamResult {
     __typename: 'FestTeamResult';
     isWinner: boolean;
+    isSecondWinner: boolean;
     horagaiRatio: number;
+    horagaiPoint: number;
     isHoragaiRatioTop: boolean;
+    isHoragaiRatioSecond: boolean;
     voteRatio: number;
+    votePoint: number;
     isVoteRatioTop: boolean;
+    isVoteRatioSecond: boolean;
     regularContributionRatio: number;
+    regularContributionPoint: number;
     isRegularContributionRatioTop: boolean;
+    isRegularContributionRatioSecond: boolean;
     challengeContributionRatio: number;
+    challengeContributionPoint: number;
     isChallengeContributionRatioTop: boolean;
+    isChallengeContributionRatioSecond: boolean;
     tricolorContributionRatio: number | null;
+    tricolorContributionPoint: number;
     isTricolorContributionRatioTop: boolean | null;
+    isTricolorContributionRatioSecond: boolean | null;
+    totalPoint: number;
     rankingHolders: FestRankingHolderConnection;
 }
 
@@ -536,7 +574,6 @@ export interface FestPlayerResult {
     maxFestPower: number | null;
 }
 
-export type FestConnection = Connection<Fest>;
 export type FestVoteConnection = Connection<FestVote>;
 export type FestRankingHolderConnection = Connection<FestRankingHolder>;
 export type FestRankingHolderEdge = Edge<FestRankingHolder>;
@@ -690,6 +727,209 @@ export interface WallpaperReward {
     downloadImages: DownloadImage[];
 }
 
+export interface SideOrderChipCategoryGroup {
+    id: string;
+    group: string;
+    image: Image;
+    name: string;
+    sideOrderChipCategoryGroupId: string;
+}
+
+export interface SideOrderFeverChipCategoryGroup {
+    id: string;
+    group: string;
+    image: Image;
+    name: string;
+}
+
+export interface SideOrderHack {
+    id: string;
+    currentLevel: number;
+    hackCategory: SideOrderHackCategory;
+    image: Image;
+    maxLevel: number;
+    name: string;
+}
+
+export interface SideOrderHackCategory {
+    id: string;
+    name: string;
+}
+
+export interface SideOrderLastStage {
+    id: string;
+    boss: SideOrderEnemy | null;
+    difficulty: string;
+    rule: SideOrderTryRule | null;
+    stage: SideOrderStage;
+    subGoal: SideOrderSubGoal | null;
+    troubleEvent: SideOrderTroubleEvent | null;
+    feverChipCategoryGroup: SideOrderFeverChipCategoryGroup | null;
+}
+
+export interface SideOrderStage {
+    id: string;
+    name: string;
+}
+
+export interface SideOrderSubGoal {
+    id: string;
+    name: string;
+}
+
+export interface SideOrderTroubleEvent {
+    id: string;
+    name: string;
+}
+
+export interface SideOrderTryRule {
+    id: string;
+    image: Image;
+    name: string;
+}
+
+export type SideOrderChipConnection = Connection<SideOrderChip>;
+
+export interface SideOrderHackSetting {
+    currentLevel: number;
+    hack: SideOrderHack;
+}
+
+export type SideOrderHackSettingConnection = Connection<SideOrderHackSetting>;
+
+export interface SideOrderTryPoint {
+    chip: SideOrderChip;
+    chipIndex: number;
+    kind: string;
+    point: number;
+}
+
+export type SideOrderTryPointConnection = Connection<SideOrderTryPoint>;
+export type SideOrderTryPointEdge = Edge<SideOrderTryPoint>;
+
+export interface SideOrderChipUsageRate {
+    __typename: 'SideOrderChipUsageRate';
+    chipCategoryGroup: SideOrderChipCategoryGroup;
+    usageRate: number;
+}
+
+export interface SideOrderDroneAction {
+    image: Image;
+    isEmpty: boolean;
+    name: string;
+}
+
+export interface SideOrderEnemy {
+    id: string;
+    image: Image;
+    isPortal: boolean;
+    name: string;
+}
+
+export interface SideOrderChipCategory {
+    id: string;
+    image: Image;
+    categoryGroup: SideOrderChipCategoryGroup;
+    name: string;
+}
+
+export interface SideOrderChip {
+    id: string;
+    chipCategory: SideOrderChipCategory;
+    image: Image;
+    maxAccumulateCount: number;
+    name: string;
+}
+
+export interface SideOrderChipRecord {
+    acquireCount: number;
+    chip: SideOrderChip;
+    currentAccumulateCount: number;
+    highestAccumulateCount: number;
+}
+
+export type SideOrderChipRecordConnection = Connection<SideOrderChipRecord>;
+
+export interface SideOrderPalette {
+    id: string;
+    isHachi: boolean;
+    sideOrderPaletteId: string;
+    image: Image;
+    name: string;
+    weapon: Weapon;
+}
+
+export interface SideOrderTryResult {
+    id: string;
+    cause: string;
+    clearTimeSec: number;
+    enemy: SideOrderEnemy;
+    floor: number;
+    nextTryResult: SideOrderTryResult | null;
+    palette: SideOrderPalette;
+    playedTime: string;
+    previousTryResult: SideOrderTryResult | null;
+    primaryChipUsageRate: SideOrderChipUsageRate;
+    result: unknown;
+    retry: unknown;
+    score: number;
+    secondaryChipUsageRate: SideOrderChipUsageRate;
+    slots: SideOrderChipConnection;
+    chipRecords: SideOrderChipRecordConnection;
+    hackSettings: SideOrderHackSettingConnection;
+    points: SideOrderTryPointConnection;
+    secondBoss: SideOrderEnemy;
+    firstBoss: SideOrderEnemy | null;
+    lastStage: SideOrderLastStage | null;
+    hack: SideOrderHack | null;
+    availableChipSlotCount: number;
+    bossHackLevel: number;
+    coin: number;
+    droneHackLevel: number;
+    gemHackLevel: number;
+    hackCategoryLevel: number;
+    hackTotalLevel: number;
+    ikuraHackLevel: number;
+    paidCoin: number;
+    paletteKeyStatus: unknown;
+    pearl: unknown;
+    pearlRate: unknown;
+    playerHackLevel: number;
+    randomHackLevel: number;
+    shopHackLevel: number;
+    specialWeapon: SpecialWeapon;
+    subWeapon: SubWeapon;
+    chips: SideOrderChipConnection;
+}
+
+export type SideOrderTryResultConnection = Connection<SideOrderTryResult>;
+
+export interface SideOrderPaletteRecord {
+    clearCount: number;
+    clearOrder: number;
+    fastestTryResult: SideOrderTryResult;
+    highestFloor: number;
+    palette: SideOrderPalette;
+    reward: WallpaperReward;
+}
+
+export interface SideOrderDefeatEnemyRecord {
+    defeatCount: number;
+    enemy: SideOrderEnemy;
+}
+
+export interface SideOrderRecord {
+    __typename: 'SideOrderRecord';
+    chipUsageRates: SideOrderChipUsageRate[];
+    colorChips: SideOrderChipRecordConnection;
+    defeatBossRecords: SideOrderDefeatEnemyRecord[];
+    defeatEnemyRecords: SideOrderDefeatEnemyRecord[];
+    highestScoreTryResult: SideOrderTryResult;
+    palettes: SideOrderPaletteRecord[];
+    reward: WallpaperReward;
+    tryResults: SideOrderTryResultConnection;
+}
+
 export interface PlayHistory {
     currentTime: string;
     gameStartTime: string;
@@ -715,6 +955,14 @@ export interface PlayHistory {
     xMatchSeasonHistory: XMatchSeasonHistoryConnection;
     bankaraMatchOpenPlayHistory: PlayHistoryTrophyRecord;
     leagueMatchPlayHistory: PlayHistoryTrophyRecord;
+    maxWeaponPowerTotal: number | null;
+    weaponPowerMeasureNum: number | null;
+    seasonHistories: SeasonHistoryConnection;
+    maxBestNinePower: number | null;
+    maxBestNinePowerSeasonName: string | null;
+    maxBestNineRank: number | null;
+    maxBestNineRankSeasonName: string | null;
+    weaponHistories: WeaponHistoryConnection;
 }
 
 export interface XMatchMax {
@@ -734,6 +982,7 @@ export interface WeaponHistory {
 }
 
 export type WeaponHistoryConnection = Connection<WeaponHistory>;
+export type WeaponHistoryEdge = Edge<WeaponHistory>;
 
 export interface WeaponCategoryUtilRatio {
     weaponCategory: WeaponCategory;
@@ -756,6 +1005,7 @@ export interface XMatchSeasonHistory {
     rankGl: unknown;
     rankLf: unknown;
     xRankingSeason: XRankingSeason;
+    xRankingSeasonId: string;
 }
 
 export type XMatchSeasonHistoryConnection = Connection<XMatchSeasonHistory>;
@@ -918,6 +1168,7 @@ export interface CoopSetting {
     coopStage: CoopStage;
     weapons: CoopSupplyWeapon[];
     rule: CoopRule | keyof typeof CoopRule;
+    boss: CoopEnemy
 }
 
 export interface LeagueMatchSchedule {
@@ -953,7 +1204,19 @@ export interface WeaponRecordStats {
     expToLevelUp: number;
     win: number;
     vibes: number;
+    currentWeaponPowerOrder: WeaponPowerOrder | null;
+    maxWeaponPower: number | null;
 }
+
+export interface WeaponPowerOrder {
+    id: string;
+    order: number;
+    weapon: Weapon;
+    weaponPower: number;
+}
+
+export type WeaponPowerOrderConnection = Connection<WeaponPowerOrder>;
+export type WeaponPowerOrderEdge = Edge<WeaponPowerOrder>;
 
 export interface SubWeapon {
     __typename: 'SubWeapon';
@@ -1103,6 +1366,7 @@ export interface VsPlayer {
     __typename: 'VsPlayer';
     __isPlayer: 'VsPlayer';
     id: string;
+    callSign: CallSign;
     byname: string; // "Splatlandian Youth"
     name: string;
     nameId: string;
@@ -1118,6 +1382,11 @@ export interface VsPlayer {
     crown: boolean;
     festDragonCert: FestDragonCert | keyof typeof FestDragonCert;
     festGrade: string | null;
+}
+
+export interface CallSign {
+    id: string;
+    name: string;
 }
 
 export interface VsPlayerResult {
@@ -1154,6 +1423,7 @@ export interface BankaraMatchHistory {
     earnedUdemaePoint: number | null;
     mode: BankaraMatchMode | keyof typeof BankaraMatchMode;
     bankaraPower: BankaraMatchPower;
+    weaponPower: number | null;
 }
 export interface BankaraMatchPower {
     power: unknown;
@@ -1180,6 +1450,7 @@ export interface FestMatchHistory {
     contribution: number;
     jewel: number;
     myFestPower: number | null;
+    conchShell: number | null;
 }
 
 export type VsHistoryGroupConnection = Connection<VsHistoryGroup>;
@@ -1188,6 +1459,65 @@ export type VsHistoryDetailConnection = Connection<VsHistoryDetail>;
 export type XRankingHolder = any;
 export type XRankingHolderConnection = Connection<XRankingHolder>;
 export type XRankingHolderEdge = Edge<XRankingHolder>;
+
+export type XRankingSeasonEdge = Edge<XRankingSeason>;
+
+export interface BestNine {
+    powerTotal: number;
+    weaponPowerOrders: WeaponPowerOrderConnection;
+}
+
+export interface BestNineRankingPlayer {
+    bestNine: BestNine;
+    name: string;
+    userIcon: Image;
+}
+
+export interface BestNineRankingHolder {
+    id: string;
+    bestNine: BestNine;
+    name: string;
+    nameId: string;
+    rank: number;
+    rankDiff: number | null;
+}
+
+export type BestNineRankingHolderConnection = Connection<BestNineRankingHolder>;
+
+export interface BestNineRankingSeason {
+    id: string;
+    endTime: string;
+    isCurrent: boolean;
+    lastUpdateTime: string;
+    name: string;
+    ranking: BestNineRankingHolderConnection;
+    startTime: string;
+}
+
+export type BestNineRankingSeasonConnection = Connection<BestNineRankingSeason>;
+export type BestNineRankingSeasonEdge = Edge<BestNineRankingSeason>;
+
+export interface BestNineRanking {
+    currentPlayer: BestNineRankingPlayer;
+    currentSeason: BestNineRankingSeason;
+    pastSeasons: BestNineRankingSeasonConnection;
+}
+
+export interface BestNineSeasonHistory {
+    bestNine: BestNine;
+    bestNineRankingSeasonId: string;
+    rank: number;
+}
+
+export interface SeasonHistory {
+    id: string;
+    seasonName: string;
+    bestNineHistory: BestNineSeasonHistory;
+    xMatchHistory: XMatchSeasonHistory;
+}
+
+export type SeasonHistoryConnection = Connection<SeasonHistory>;
+export type SeasonHistoryEdge = Edge<SeasonHistory>;
 
 export interface XRankingSeason {
     __typename: 'XRankingSeason';

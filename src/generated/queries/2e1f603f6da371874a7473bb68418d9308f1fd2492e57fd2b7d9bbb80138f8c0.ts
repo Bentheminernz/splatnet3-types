@@ -6,7 +6,7 @@ import { Badge, Color, Fest, FestRankingHolder, FestRankingHolderConnection, Fes
  *
  * query DetailRankingQuery
  *
- * Generated 30/08/2023 from SplatNet 3 4.0.0-091d4283.
+ * Generated 29/04/2026 from SplatNet 3 10.0.0-dfefd0af.
  */
 interface DetailRankingQuery_2e1f603 {
     fest: /** unknown type */ OperationFieldType<'DetailRankingQuery', 'node', ({
