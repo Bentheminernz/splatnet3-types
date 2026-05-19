@@ -96,7 +96,8 @@ export type FestRankingHolder_rankingPagination = FestTeamResult_rankingPaginati
 export type Fest_votingStatus = Exclude<ResultType<RequestId.DetailVotingStatusQuery>['fest'], null>;
 export type FestTeam_votingStatus = Fest_votingStatus['teams'][0];
 
-export type Fest_record = ResultType<RequestId.FestRecordQuery>['festRecords']['nodes'][0];
+// TODO: Need to figure out fest records
+export type Fest_record = ResultType<RequestId.FestRecordQuery>['festRecords']['edges'][0]['node']
 export type FestTeam_record = Fest_record['teams'][0];
 
 //
