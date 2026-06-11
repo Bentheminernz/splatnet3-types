@@ -6,7 +6,7 @@ import { Image, LeagueMatchEvent, LeagueMatchHistoryGroup, MaskingImage, Special
  *
  * query EventBattleHistoriesQuery
  *
- * Generated 29/04/2026 from SplatNet 3 10.0.0-dfefd0af.
+ * Generated 11/06/2026 from SplatNet 3 10.0.0-4787c271.
  */
 interface EventBattleHistoriesQuery_e47f9aa {
     eventBattleHistories: /** VsResult */ OperationFieldType<'EventBattleHistoriesQuery', 'vsResult', {

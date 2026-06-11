@@ -6,7 +6,7 @@ import { BynameReward, CardSleeveReward, Challenge, ChallengeHome, ChallengeJour
  *
  * query JourneyChallengeDetailRefetchQuery
  *
- * Generated 29/04/2026 from SplatNet 3 10.0.0-dfefd0af.
+ * Generated 11/06/2026 from SplatNet 3 10.0.0-4787c271.
  */
 interface JourneyChallengeDetailRefetchQuery_c7e4044 {
     challengeHome: /** ChallengeHome */ OperationFieldType<'JourneyChallengeDetailRefetchQuery', 'challenge', ({

@@ -6,7 +6,7 @@ import { CoopBossResult, CoopEnemy, CoopGrade, CoopGroupHighestResult, CoopHisto
  *
  * query refetchableCoopHistory_coopResultQuery
  *
- * Generated 29/04/2026 from SplatNet 3 10.0.0-dfefd0af.
+ * Generated 11/06/2026 from SplatNet 3 10.0.0-4787c271.
  */
 interface refetchableCoopHistory_coopResultQuery_20d93df {
     coopResult: /** CoopResult */ OperationFieldType<'refetchableCoopHistory_coopResultQuery', 'coopResult', {

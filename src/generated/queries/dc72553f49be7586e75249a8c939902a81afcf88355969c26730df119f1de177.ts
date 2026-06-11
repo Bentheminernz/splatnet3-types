@@ -6,7 +6,7 @@ import { Image, SideOrderChip, SideOrderChipCategory, SideOrderChipRecord, SideO
  *
  * query SideOrderRecordColorChipRefetchQuery
  *
- * Generated 29/04/2026 from SplatNet 3 10.0.0-dfefd0af.
+ * Generated 11/06/2026 from SplatNet 3 10.0.0-4787c271.
  */
 interface SideOrderRecordColorChipRefetchQuery_dc72553 {
     sideOrderRecord: /** SideOrderRecord */ OperationFieldType<'SideOrderRecordColorChipRefetchQuery', 'sideOrderRecord', {

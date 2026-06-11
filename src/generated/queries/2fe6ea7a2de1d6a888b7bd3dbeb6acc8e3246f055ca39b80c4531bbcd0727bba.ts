@@ -6,7 +6,7 @@ import { Image, MaskingImage, SpecialWeapon, VsHistoryDetail, VsHistoryDetailCon
  *
  * query RegularBattleHistoriesQuery
  *
- * Generated 29/04/2026 from SplatNet 3 10.0.0-dfefd0af.
+ * Generated 11/06/2026 from SplatNet 3 10.0.0-4787c271.
  */
 interface RegularBattleHistoriesQuery_2fe6ea7 {
     regularBattleHistories: /** VsResult */ OperationFieldType<'RegularBattleHistoriesQuery', 'vsResult', {

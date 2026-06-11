@@ -6,7 +6,7 @@ import { Badge, Color, Image, Nameplate, NameplateBackground, PageInfo, Player, 
  *
  * query DetailTabViewWeaponTopsArRefetchQuery
  *
- * Generated 29/04/2026 from SplatNet 3 10.0.0-dfefd0af.
+ * Generated 11/06/2026 from SplatNet 3 10.0.0-4787c271.
  */
 interface DetailTabViewWeaponTopsArRefetchQuery_0d97601 {
     node: /** unknown type */ OperationFieldType<'DetailTabViewWeaponTopsArRefetchQuery', 'node', ({

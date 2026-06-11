@@ -6,7 +6,7 @@ import { Award, Badge, ClothingGear, Color, Fest, FestTeam, Gear, GearPower, Hea
  *
  * query ReplayUploadedReplayListRefetchQuery
  *
- * Generated 29/04/2026 from SplatNet 3 10.0.0-dfefd0af.
+ * Generated 11/06/2026 from SplatNet 3 10.0.0-4787c271.
  */
 interface ReplayUploadedReplayListRefetchQuery_1e42b22 {
     currentFest: /** Fest */ OperationFieldType<'ReplayUploadedReplayListRefetchQuery', 'currentFest', {

@@ -6,7 +6,7 @@ import { CoopDefeatEnemyRecord, CoopEnemy, CoopRecord, Image } from '../../types
  *
  * query DefeatEnemyRecordRefetchQuery
  *
- * Generated 29/04/2026 from SplatNet 3 10.0.0-dfefd0af.
+ * Generated 11/06/2026 from SplatNet 3 10.0.0-4787c271.
  */
 interface DefeatEnemyRecordRefetchQuery_f79466b {
     coopRecord: /** CoopRecord */ OperationFieldType<'DefeatEnemyRecordRefetchQuery', 'coopRecord', {

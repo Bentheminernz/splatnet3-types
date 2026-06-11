@@ -6,7 +6,7 @@ import { BankaraMatchHistory, Color, CurrentPlayer, Fest, FestTeam, Image, Maski
  *
  * query LatestBattleHistoriesRefetchQuery
  *
- * Generated 29/04/2026 from SplatNet 3 10.0.0-dfefd0af.
+ * Generated 11/06/2026 from SplatNet 3 10.0.0-4787c271.
  */
 type LatestBattleHistoriesRefetchQuery_58bf172<
     fetchCurrentPlayer extends boolean = boolean,

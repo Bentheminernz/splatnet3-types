@@ -6,7 +6,7 @@ import { Badge, Color, Image, Nameplate, NameplateBackground, PageInfo, Player, 
  *
  * query DetailTabViewXRankingClRefetchQuery
  *
- * Generated 29/04/2026 from SplatNet 3 10.0.0-dfefd0af.
+ * Generated 11/06/2026 from SplatNet 3 10.0.0-4787c271.
  */
 interface DetailTabViewXRankingClRefetchQuery_485e5de {
     node: /** unknown type */ OperationFieldType<'DetailTabViewXRankingClRefetchQuery', 'node', ({

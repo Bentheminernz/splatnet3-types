@@ -6,7 +6,7 @@ import { LeagueMatchEvent, LeagueMatchRankingSeason, LeagueMatchRankingSeasonCon
  *
  * query EventMatchRankingPaginationQuery
  *
- * Generated 29/04/2026 from SplatNet 3 10.0.0-dfefd0af.
+ * Generated 11/06/2026 from SplatNet 3 10.0.0-4787c271.
  */
 type EventMatchRankingPaginationQuery_2af2457 = ({
     leagueMatchRankingSeasons: /** LeagueMatchRankingSeasonConnection */ OperationFieldType<'EventMatchRankingPaginationQuery', 'leagueMatchRankingSeasons', {

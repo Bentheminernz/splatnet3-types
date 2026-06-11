@@ -6,7 +6,7 @@ import { BestNineRanking, BestNineRankingSeason, BestNineRankingSeasonConnection
  *
  * query WeaponRanking_PastSeasonRankings_PaginationQuery
  *
- * Generated 29/04/2026 from SplatNet 3 10.0.0-dfefd0af.
+ * Generated 11/06/2026 from SplatNet 3 10.0.0-4787c271.
  */
 interface WeaponRanking_PastSeasonRankings_PaginationQuery_24b6799 {
     bestNineRanking: /** BestNineRanking */ OperationFieldType<'WeaponRanking_PastSeasonRankings_PaginationQuery', 'bestNineRanking', ({

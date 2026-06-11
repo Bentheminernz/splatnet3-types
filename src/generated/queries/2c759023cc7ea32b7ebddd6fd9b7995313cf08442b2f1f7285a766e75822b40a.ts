@@ -6,7 +6,7 @@ import { Image, SpecialWeapon, SubWeapon, Weapon, WeaponConnection, WeaponPowerO
  *
  * query WeaponCollectionRefetchQuery
  *
- * Generated 29/04/2026 from SplatNet 3 10.0.0-dfefd0af.
+ * Generated 11/06/2026 from SplatNet 3 10.0.0-4787c271.
  */
 interface WeaponCollectionRefetchQuery_2c75902 {
     weaponRecords: /** WeaponConnection */ OperationFieldType<'WeaponCollectionRefetchQuery', 'weapons', {

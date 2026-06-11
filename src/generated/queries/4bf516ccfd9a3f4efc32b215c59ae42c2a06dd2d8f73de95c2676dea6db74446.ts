@@ -6,7 +6,7 @@ import { CoopHistoryDetail } from '../../types.js';
  *
  * query CoopHistoryDetailRefetchQuery
  *
- * Generated 29/04/2026 from SplatNet 3 10.0.0-dfefd0af.
+ * Generated 11/06/2026 from SplatNet 3 10.0.0-4787c271.
  */
 interface CoopHistoryDetailRefetchQuery_4bf516c {
     node: /** unknown type */ OperationFieldType<'CoopHistoryDetailRefetchQuery', 'node', ({

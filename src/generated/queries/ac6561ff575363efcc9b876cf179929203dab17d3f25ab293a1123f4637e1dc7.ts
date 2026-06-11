@@ -6,7 +6,7 @@ import { BankaraMatchChallenge, BankaraMatchHistory, Color, Fest, FestTeam, Imag
  *
  * query PagerUpdateBattleHistoriesByVsModeQuery
  *
- * Generated 29/04/2026 from SplatNet 3 10.0.0-dfefd0af.
+ * Generated 11/06/2026 from SplatNet 3 10.0.0-4787c271.
  */
 type PagerUpdateBattleHistoriesByVsModeQuery_ac6561f<
     isRegular extends boolean = boolean,

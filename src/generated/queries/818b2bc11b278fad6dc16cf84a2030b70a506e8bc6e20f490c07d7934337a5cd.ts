@@ -6,7 +6,7 @@ import { ChallengeHome, ChallengeJourney, ChallengeJourneyConnection, Image } fr
  *
  * query ChallengeRefetchQuery
  *
- * Generated 29/04/2026 from SplatNet 3 10.0.0-dfefd0af.
+ * Generated 11/06/2026 from SplatNet 3 10.0.0-4787c271.
  */
 interface ChallengeRefetchQuery_818b2bc {
     challenge: /** ChallengeHome */ OperationFieldType<'ChallengeRefetchQuery', 'challenge', {

@@ -6,7 +6,7 @@ import { Color, CurrentPlayer, Fest, FestConnection, FestEdge, FestPlayerResult,
  *
  * query FestRecordPaginationQuery
  *
- * Generated 29/04/2026 from SplatNet 3 10.0.0-dfefd0af.
+ * Generated 11/06/2026 from SplatNet 3 10.0.0-4787c271.
  */
 type FestRecordPaginationQuery_7ab5d88 = ({
     currentPlayer: /** CurrentPlayer */ OperationFieldType<'FestRecordPaginationQuery', 'currentPlayer', {

@@ -6,7 +6,7 @@ import { Brand, ClothingGear, ClothingGearConnection, Gear, GearPower, GearRecor
  *
  * query myOutfitCommonDataEquipmentsQuery
  *
- * Generated 29/04/2026 from SplatNet 3 10.0.0-dfefd0af.
+ * Generated 11/06/2026 from SplatNet 3 10.0.0-4787c271.
  */
 interface myOutfitCommonDataEquipmentsQuery_45a4c34 {
     clothingGears: /** ClothingGearConnection */ OperationFieldType<'myOutfitCommonDataEquipmentsQuery', 'clothingGears', {

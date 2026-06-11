@@ -6,7 +6,7 @@ import { Badge, BestNine, BestNineRankingHolder, BestNineRankingHolderConnection
  *
  * query WeaponRankingDetail_Ranking_RefetchQuery
  *
- * Generated 29/04/2026 from SplatNet 3 10.0.0-dfefd0af.
+ * Generated 11/06/2026 from SplatNet 3 10.0.0-4787c271.
  */
 interface WeaponRankingDetail_Ranking_RefetchQuery_64ebddb {
     node: /** unknown type */ OperationFieldType<'WeaponRankingDetail_Ranking_RefetchQuery', 'node', ({

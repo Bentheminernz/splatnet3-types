@@ -6,7 +6,7 @@ import { Image, MyOutfitShare } from '../../types.js';
  *
  * query useShareMyOutfitQuery
  *
- * Generated 29/04/2026 from SplatNet 3 10.0.0-dfefd0af.
+ * Generated 11/06/2026 from SplatNet 3 10.0.0-4787c271.
  */
 interface useShareMyOutfitQuery_5502b09 {
     myOutfitShare: /** MyOutfitShare */ OperationFieldType<'useShareMyOutfitQuery', 'myOutfitShare', {

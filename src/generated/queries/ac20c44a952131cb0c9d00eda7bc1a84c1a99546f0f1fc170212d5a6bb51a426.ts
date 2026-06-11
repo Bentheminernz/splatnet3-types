@@ -6,7 +6,7 @@ import { Brand, BrandConnection, GearPower, GearPowerConnection, Image, SpecialW
  *
  * query myOutfitCommonDataFilteringConditionQuery
  *
- * Generated 29/04/2026 from SplatNet 3 10.0.0-dfefd0af.
+ * Generated 11/06/2026 from SplatNet 3 10.0.0-4787c271.
  */
 interface myOutfitCommonDataFilteringConditionQuery_ac20c44 {
     brands: /** BrandConnection */ OperationFieldType<'myOutfitCommonDataFilteringConditionQuery', 'brands', {

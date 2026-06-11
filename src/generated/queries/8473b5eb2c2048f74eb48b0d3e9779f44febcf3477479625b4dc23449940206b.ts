@@ -6,7 +6,7 @@ import { CurrentPlayer, Image } from '../../types.js';
  *
  * query SettingQuery
  *
- * Generated 29/04/2026 from SplatNet 3 10.0.0-dfefd0af.
+ * Generated 11/06/2026 from SplatNet 3 10.0.0-4787c271.
  */
 interface SettingQuery_8473b5e {
     currentPlayer: /** CurrentPlayer */ OperationFieldType<'SettingQuery', 'currentPlayer', {

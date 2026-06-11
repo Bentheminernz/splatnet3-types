@@ -6,7 +6,7 @@ import { Image, PageInfo, PlayHistory, Weapon, WeaponCategory, WeaponCategoryUti
  *
  * query WeaponHistory_PaginationQuery
  *
- * Generated 29/04/2026 from SplatNet 3 10.0.0-dfefd0af.
+ * Generated 11/06/2026 from SplatNet 3 10.0.0-4787c271.
  */
 interface WeaponHistory_PaginationQuery_aca45d9 {
     playHistory: /** PlayHistory */ OperationFieldType<'WeaponHistory_PaginationQuery', 'playHistory', ({

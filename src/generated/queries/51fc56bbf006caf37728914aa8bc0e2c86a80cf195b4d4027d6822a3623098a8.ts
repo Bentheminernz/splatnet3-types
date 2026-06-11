@@ -6,7 +6,7 @@ import { Banner, CurrentPlayer, FooterBigRunMessage, FooterFestMessage, FooterLe
  *
  * query HomeQuery
  *
- * Generated 29/04/2026 from SplatNet 3 10.0.0-dfefd0af.
+ * Generated 11/06/2026 from SplatNet 3 10.0.0-4787c271.
  */
 interface HomeQuery_51fc56b {
     banners: /** Banner */ OperationFieldType<'HomeQuery', 'banners', {

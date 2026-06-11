@@ -6,7 +6,7 @@ import { BankaraMatchSetting, Color, CoopEnemy, CoopGroupingSchedule, CoopSchedu
  *
  * query StageScheduleQuery
  *
- * Generated 29/04/2026 from SplatNet 3 10.0.0-dfefd0af.
+ * Generated 11/06/2026 from SplatNet 3 10.0.0-4787c271.
  */
 interface StageScheduleQuery_4d18c17 {
     bankaraSchedules: /** VsScheduleConnection */ OperationFieldType<'StageScheduleQuery', 'vsSchedules', {

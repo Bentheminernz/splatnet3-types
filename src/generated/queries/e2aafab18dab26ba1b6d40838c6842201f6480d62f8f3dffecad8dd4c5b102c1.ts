@@ -6,7 +6,7 @@ import { Color, Fest, FestTeam, FestVote, FestVoteConnection, Image } from '../.
  *
  * query DetailVotingStatusQuery
  *
- * Generated 29/04/2026 from SplatNet 3 10.0.0-dfefd0af.
+ * Generated 11/06/2026 from SplatNet 3 10.0.0-4787c271.
  */
 interface DetailVotingStatusQuery_e2aafab {
     fest: /** unknown type */ OperationFieldType<'DetailVotingStatusQuery', 'node', ({

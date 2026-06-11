@@ -6,7 +6,7 @@ import { DownloadImage, Image, SideOrderChipCategoryGroup, SideOrderChipUsageRat
  *
  * query SideOrderRecordPaletteRefetchQuery
  *
- * Generated 29/04/2026 from SplatNet 3 10.0.0-dfefd0af.
+ * Generated 11/06/2026 from SplatNet 3 10.0.0-4787c271.
  */
 interface SideOrderRecordPaletteRefetchQuery_5399ad2 {
     sideOrderRecord: /** SideOrderRecord */ OperationFieldType<'SideOrderRecordPaletteRefetchQuery', 'sideOrderRecord', {

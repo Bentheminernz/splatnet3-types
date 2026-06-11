@@ -6,7 +6,7 @@ import { BynameReward, CheckinHistory, ConsumingReward, Image, NameplateBackgrou
  *
  * query CheckinQuery
  *
- * Generated 29/04/2026 from SplatNet 3 10.0.0-dfefd0af.
+ * Generated 11/06/2026 from SplatNet 3 10.0.0-4787c271.
  */
 interface CheckinQuery_dc83204 {
     checkinHistories: /** CheckinHistory */ OperationFieldType<'CheckinQuery', 'checkinHistories', {
