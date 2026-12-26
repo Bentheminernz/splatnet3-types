@@ -6,7 +6,7 @@ import { BynameReward, CheckinHistory, ConsumingReward, CreateCheckinHistoryPayl
  *
  * mutation CheckinWithQRCodeMutation
  *
- * Generated 11/06/2026 from SplatNet 3 10.0.0-4787c271.
+ * Generated 26/12/2026 from SplatNet 3 10.0.0-d15503c4.
  */
 interface CheckinWithQRCodeMutation_b9a6f95 {
     createCheckinHistory: /** CreateCheckinHistoryPayload */ OperationFieldType<'CheckinWithQRCodeMutation', 'createCheckinHistory', {

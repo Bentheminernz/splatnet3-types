@@ -6,7 +6,7 @@ import { BynameReward, CardSleeveReward, Challenge, ChallengeJourney, ChallengeR
  *
  * mutation SupportButton_SupportChallengeMutation
  *
- * Generated 11/06/2026 from SplatNet 3 10.0.0-4787c271.
+ * Generated 26/12/2026 from SplatNet 3 10.0.0-d15503c4.
  */
 interface SupportButton_SupportChallengeMutation_3165b76 {
     supportChallenge: /** SupportChallengePayload */ OperationFieldType<'SupportButton_SupportChallengeMutation', 'supportChallenge', {

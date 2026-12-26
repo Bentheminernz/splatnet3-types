@@ -6,7 +6,7 @@ import { CurrentPlayer, Image, MaskingImage, SpecialWeapon, VsHistoryDetail, VsH
  *
  * query XBattleHistoriesRefetchQuery
  *
- * Generated 11/06/2026 from SplatNet 3 10.0.0-4787c271.
+ * Generated 26/12/2026 from SplatNet 3 10.0.0-d15503c4.
  */
 type XBattleHistoriesRefetchQuery_a175dc5<
     fetchCurrentPlayer extends boolean = boolean,

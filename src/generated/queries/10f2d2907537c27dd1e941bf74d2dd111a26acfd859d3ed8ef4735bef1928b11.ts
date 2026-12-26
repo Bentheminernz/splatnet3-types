@@ -6,7 +6,7 @@ import { Challenge, ChallengeHome, ChallengeJourney, GearReward, Image } from '.
  *
  * query JourneyRefetchQuery
  *
- * Generated 11/06/2026 from SplatNet 3 10.0.0-4787c271.
+ * Generated 26/12/2026 from SplatNet 3 10.0.0-d15503c4.
  */
 interface JourneyRefetchQuery_10f2d29 {
     challengeInfo: /** ChallengeHome */ OperationFieldType<'JourneyRefetchQuery', 'challenge', ({

@@ -3,13 +3,16 @@
     "version": "0.0.0",
     "description": "TypeScript types for SplatNet 3 and splatoon3.ink",
     "author": "Samuel Elliott",
+    "maintainers": [
+      "Ben Lawrence <ben@benlawrence.nz>"
+    ],
     "type": "module",
     "repository": {
         "type": "git",
-        "url": "git@gitlab.fancy.org.uk:samuel/splatnet3-types.git"
+        "url": "https://github.com/bentheminernz/splatnet3-types"
     },
-    "homepage": "https://gitlab.fancy.org.uk/samuel/splatnet3-types",
-    "bugs": "https://github.com/nintendoapis/splatnet3-types/issues",
+    "homepage": "https://github.com/bentheminernz/splatnet3-types/issues",
+    "bugs": "https://github.com/bentheminernz/splatnet3-types/issues",
     "exports": {
         "./splatnet3": "./dist/splatnet3.js",
         "./graphql/*": "./dist/generated/queries/*.js",

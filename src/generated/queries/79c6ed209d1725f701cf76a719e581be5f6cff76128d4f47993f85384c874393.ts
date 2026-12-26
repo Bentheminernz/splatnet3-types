@@ -6,7 +6,7 @@ import { Image, PageInfo, SideOrderChip, SideOrderChipCategory, SideOrderChipCat
  *
  * query SideOrderChallengeDetailQuery
  *
- * Generated 11/06/2026 from SplatNet 3 10.0.0-4787c271.
+ * Generated 26/12/2026 from SplatNet 3 10.0.0-d15503c4.
  */
 interface SideOrderChallengeDetailQuery_79c6ed2 {
     node: /** unknown type */ OperationFieldType<'SideOrderChallengeDetailQuery', 'node', ({

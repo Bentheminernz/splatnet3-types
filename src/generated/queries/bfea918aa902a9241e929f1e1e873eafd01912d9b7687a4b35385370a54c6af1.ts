@@ -6,7 +6,7 @@ import { Image, SideOrderDefeatEnemyRecord, SideOrderEnemy, SideOrderRecord } fr
  *
  * query SideOrderRecordEnemyRefetchQuery
  *
- * Generated 11/06/2026 from SplatNet 3 10.0.0-4787c271.
+ * Generated 26/12/2026 from SplatNet 3 10.0.0-d15503c4.
  */
 interface SideOrderRecordEnemyRefetchQuery_bfea918 {
     sideOrderRecord: /** SideOrderRecord */ OperationFieldType<'SideOrderRecordEnemyRefetchQuery', 'sideOrderRecord', {

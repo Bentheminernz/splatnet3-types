@@ -6,7 +6,7 @@ import { Badge, Color, Image, LeagueMatchEvent, LeagueMatchRankingDetail, League
  *
  * query EventMatchRankingPeriodQuery
  *
- * Generated 11/06/2026 from SplatNet 3 10.0.0-4787c271.
+ * Generated 26/12/2026 from SplatNet 3 10.0.0-d15503c4.
  */
 interface EventMatchRankingPeriodQuery_ad4097d {
     rankingPeriod: /** unknown type */ OperationFieldType<'EventMatchRankingPeriodQuery', 'node', ({
